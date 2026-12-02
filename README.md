@@ -1,5 +1,10 @@
 # AlphaScope | Quantitative Investment Intelligence
 
+![Focus](https://img.shields.io/badge/Focus-Financial%20Analytics-17698a) ![Scope](https://img.shields.io/badge/Scope-Research%20Prototype-405c87) ![Stack](https://img.shields.io/badge/Stack-Python%20%2B%20Streamlit-0d766e)
+
+**Explore:** [Case study](CASE_STUDY.md) · [Methodology](docs/methodology.md) · [Run locally](#try-the-application-locally)
+
+
 **Research toolkit for screening, historical risk analysis and scenario-based valuation**
 
 [Read the technical case study](CASE_STUDY.md) · [Methods and limitations](docs/release.md) · [Dashboard source](app.py)
